@@ -1,4 +1,4 @@
-# ML4: Classification Strategies — From Probabilities to Decisions
+# ML4: Classification Strategies
 
 This project shifts the focus from predicting continuous values to solving **classification problems**. I explored how to teach algorithms to categorize data, distinguish "lemon" cars from good ones, and evaluate these decisions using industry-standard metrics.
 
